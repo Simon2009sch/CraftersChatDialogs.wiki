@@ -9,6 +9,8 @@
  * **Command Action:**
    Can execute a command as Console or the player that the Action was activated on. Also has support to execute as operator.
 
+
+
 * **Sound Action:**
   Plays a sound for the player it was activated on.
 
@@ -27,4 +29,4 @@ Input Actions are intended to be used to take text/number input from users. Ever
    *Double Input Action*.
    These three basicly do the
    same thing but just Return
-   their respective data typen.
+   their respective data type.
