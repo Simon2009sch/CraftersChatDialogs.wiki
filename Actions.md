@@ -5,6 +5,7 @@ _(Code examples comming soon)_
   of inputting a Event based
   Action into Buttons.
 
+## Actions
  * **Clear Chat Action:**
    Clears the Chat of the Player that it was activated on. 
 
