@@ -8,7 +8,7 @@ Input Actions are intended to be used to take text/number input from users. Ever
 
  * **String Input Action:**
    String Input Actions take in 
-   a onResponse variable that
+ a onResponse variable that
    is triggered when the users
    response is recieved.
  * **Number Input Actions:**
