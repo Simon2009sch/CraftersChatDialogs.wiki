@@ -8,6 +8,7 @@ _(Code examples comming soon)_
 ## Actions
  * **Clear Chat Action:**
    Clears the Chat of the Player that it was activated on. 
+`ClearChatAction clearChatAction = ClearChatAction.create();`
 
  * **Command Action:**
    Can execute a command as Console or the player that the Action was activated on. Also has support to execute as operator.
